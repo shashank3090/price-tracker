@@ -63,5 +63,5 @@ Required env vars:
 
 ## Notes
 
-- Storage is currently in-memory (`InMemoryStore`), so data resets on restart.
-- Next step for production: replace with PostgreSQL + Prisma/TypeORM.
+- Storage is persistent in MongoDB through Mongoose models (`products`, `subscriptions`, `price_history`).
+- Ensure `MONGODB_URI` is valid and credentials are correct (include `authSource` when needed).
